@@ -1,0 +1,508 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные настройки */
+body {
+    font-family: Arial;
+    background-image: url("фон.jpg");
+    background-repeat: repeat-x;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Шапка */
+header {
+    background: #666699;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.small-photo {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20%;
+    border: 3px groove #ffffff;
+}
+
+/* Профиль и настройки */
+.foto {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 30px 0 0;
+}
+
+.photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 1px solid #000000;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.photo:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 15px 5px rgba(158, 132, 173, 0.7);
+    transform: scale(1.05);
+}
+
+.settings {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px groove #9060ac;
+    object-fit: cover;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+.settings:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 20px 8px rgba(144, 96, 172, 0.6);
+    transform: scale(1.05);
+}
+
+/* Основной блок */
+.main {
+    display: flex;
+    margin: 20px;
+    height: 750px;
+}
+
+/* Контент */
+section {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+}
+
+/* Блоки карта-видео-чат */
+.inf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin: 30px 0;
+}
+
+.block {
+    width: 250px;
+    height: 300px;
+    background: white;
+    border-radius: 15px;
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-block {
+    background-image: url("спутник.jpg");
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.video-block {
+    width: 450px;
+    height: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-block video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.chat-block {
+    border-radius: 15px;
+}
+
+.chat-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.chat-img:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 15px 5px rgba(158, 132, 173, 0.7);
+    transform: scale(1.05);
+}
+
+/* Кнопка ОТКРЫТЬ */
+.open {
+    width: 110px;
+    height: 30px;
+    border: 2px solid rgb(207, 63, 63);
+    text-align: center;
+    background: rgb(185, 75, 32);
+    padding: 10px;
+    border-radius: 20%;
+    margin: -30px auto 20px;
+}
+
+.open a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.open a:hover {
+    color: rgb(143, 202, 143);
+}
+
+/* Меню навигации */
+.nav {
+    background: rgb(114, 170, 161);
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.nav-btn {
+    color: white;
+    cursor: pointer;
+    margin: 0 10px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+    font-size: 16px;
+}
+
+.nav-btn:hover {
+    background: rgba(255,255,255,0.2);
+    color: yellow;
+}
+
+/* Всплывающие окна */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+
+.popup-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.popup-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 600px;
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    overflow-y: auto;
+}
+
+.close-btn {
+position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 32px;
+    cursor: pointer;
+    color: #666;
+}
+
+.close-btn:hover {
+    color: #ff0000;
+}
+
+.popup-content h2 {
+    color: #666699;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.popup-body {
+    min-height: 200px;
+    padding: 20px 0;
+}
+
+/* Показываем окно при активации чекбокса */
+#news-toggle:checked ~ .news-popup,
+#ads-toggle:checked ~ .ads-popup {
+    display: block;
+}
+
+/* Подвал */
+.footer {
+    background: rgb(114, 170, 161);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* МЕДИАЗАПРОСЫ */
+
+/* 1. Планшеты - немного уменьшаем */
+@media (max-width: 1200px) {
+    header h1 {
+        font-size: 24px;
+    }
+    
+    .inf {
+        gap: 30px;
+    }
+    
+    .block {
+        width: 220px;
+        height: 280px;
+    }
+    
+    .video-block {
+        width: 400px;
+        height: 230px;
+    }
+}
+
+/* 2. Еще меньше - продолжаем сжимать */
+@media (max-width: 1000px) {
+    .main {
+        height: auto;
+        margin: 15px;
+    }
+    
+    .inf {
+        gap: 20px;
+    }
+    
+    .block {
+        width: 200px;
+        height: 250px;
+    }
+    
+    .video-block {
+        width: 350px;
+        height: 200px;
+    }
+    
+    .popup-content {
+        width: 500px;
+        padding: 20px;
+    }
+}
+
+/* 3. Перестраиваем в колонку на планшетах */
+@media (max-width: 800px) {
+    header h1 {
+        font-size: 22px;
+    }
+    
+    .small-photo {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .foto {
+        padding: 15px 20px 0 0;
+    }
+    
+    .photo, .settings {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .inf {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .block, .video-block {
+        width: 90%;
+        max-width: 400px;
+    }
+    
+    .block {
+        height: 300px;
+    }
+    
+    .video-block {
+        height: 250px;
+    }
+    
+    .nav {
+        margin: 15px;
+    }
+    
+    .nav-btn {
+        font-size: 14px;
+        padding: 4px 12px;
+    }
+}
+
+/* 4. Мобильные телефоны */
+@media (max-width: 600px) {
+    header {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+    
+    .small-photo {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .foto {
+        padding: 10px 15px 0 0;
+        gap: 15px;
+    }
+    
+    .photo, .settings {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .main {
+        margin: 10px;
+        flex-direction: column;
+    }
+    
+    section {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    section h2 {
+        font-size: 18px;
+    }
+    
+    .block {
+        height: 250px;
+    }
+    
+    .video-block {
+        height: 200px;
+    }
+    
+    .open {
+        width: 100px;
+        height: 25px;
+        padding: 8px;
+    }
+    
+    .open a {
+        font-size: 12px;
+    }
+    
+    .nav {
+        margin: 10px;
+        padding: 8px;
+    }
+    
+    .nav-btn {
+        font-size: 13px;
+        padding: 3px 10px;
+    }
+    
+    .popup-content {
+        padding: 15px;
+        width: 90%;
+    }
+    
+    .popup-content h2 {
+        font-size: 18px;
+    }
+    
+    .footer {
+        padding: 15px;
+    }
+    
+    .footer p {
+        font-size: 12px;
+    }
+}
+
+/* 5. Очень маленькие экраны */
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 16px;
+    }
+    
+    .small-photo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .photo, .settings {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .block {
+        height: 220px;
+    }
+    
+    .video-block {
+        height: 180px;
+    }
+    
+    .nav-btn {
+        font-size: 12px;
+        padding: 2px 8px;
+    }
+    
+    .open {
+        width: 90px;
+        height: 22px;
+        padding: 6px;
+    }
+    
+    .open a {
+        font-size: 11px;
+    }
+}
+

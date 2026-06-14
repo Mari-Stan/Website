@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="сайтUntitled-11.css">
+    <title>добро пожаловать в соседский клуб!</title>
+    <header>
+        <h1>добро пожаловать в соседский клуб!</h1> <img src="photo_5456469110633396403_y.jpg" alt="Навигация" usemap="#navigation" class="small-photo">
+    </header>
+<body>
+    <div class = "foto">
+        <a href= "профиль.html">
+            <img src="ава.jpg" alt="Навигация" usemap="#navigation" class="photo"
+            target = "Profile"></a>
+        <a><img src="настройки.png" alt="Навигация" usemap="#navigation" class="settings"></a>
+    </div>
+
+    <main  class="main">
+        <aside>
+            <div class="empty-space"></div>
+        </aside>
+
+        <section>
+            <h2>Основной контент</h2>
+            <div class="inf">
+                <a><div class="block map-block"></div></a>
+                <div class="video-block">
+                    <video controls autoplay muted loop>
+                        <source src="запись.MP4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="block chat-block">
+                    <a><img src="чат.png" alt="Чат" class="chat-img"></a>
+                </div>
+            </div>
+                <div class="open">
+                    <nav>
+                        <h3><a href="#">ОТКРЫТЬ</a></h3> 
+                    </nav>
+                </div>
+    </main>
+
+    <nav class="nav">
+        <label for="news-toggle" class="nav-btn">НОВОСТИ</label> |
+        <label for="ads-toggle" class="nav-btn">ОБЪЯВЛЕНИЯ</label>
+    </nav>
+    
+    <!-- Скрытые чекбоксы для управления -->
+    <input type="checkbox" id="news-toggle" hidden>
+    <input type="checkbox" id="ads-toggle" hidden>
+    
+    <!-- Окно НОВОСТИ -->
+    <div class="popup news-popup">
+        <label for="news-toggle" class="popup-overlay"></label>
+        <div class="popup-content">
+            <label for="news-toggle" class="close-btn">×</label>
+            <h2>НОВОСТИ</h2>
+            <div class="popup-body">
+                <p>Здесь будут новости соседского клуба...</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Окно ОБЪЯВЛЕНИЯ -->
+    <div class="popup ads-popup">
+        <label for="ads-toggle" class="popup-overlay"></label>
+        <div class="popup-content">
+            <label for="ads-toggle" class="close-btn">×</label>
+            <h2>ОБЪЯВЛЕНИЯ</h2>
+            <div class="popup-body">
+                <p>Здесь будут объявления соседей...</p>
+            </div>
+        </div>
+    </div> 
+
+    <footer class="footer">
+        <p>ПОДВАЛ <br>
+            Телешева Мария Сергеевна, <br>
+            Студентка второго курса, группы 24290907/2091
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,765 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Основные настройки */
+html, body {
+    height: 100%;
+}
+
+.body {
+    font-family: Arial;
+    background-image: url("обои профиля.jpg");
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    margin-left: 13px;
+}
+
+.photo {
+    width: 350px;
+    height: 350px;
+    border-radius: 2%;
+    border: 1px solid #000000;
+    object-fit: cover;
+    transition: all 0.3s ease;
+    margin-left: 13px;
+}
+
+.oboi {
+    width: 90px;
+    height: 36px;
+    border: 2px solid rgb(68, 68, 68);
+    text-align: center;
+    background: rgba(146, 139, 137, 0.877);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20%;
+    position: relative;
+    top: -630px;
+    margin-left: 390px;
+    display: flex;
+}
+
+.oboi a {
+    color: white;
+    text-decoration: none;
+}
+
+.oboi a:hover {
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+}
+
+.block {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 400px;
+    margin-bottom: 15px;
+    margin-left: 13px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.block h2 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.block p {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.block p:last-child {
+    margin-bottom: 0;
+}
+
+.button {
+    background: #4a6fa5;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-align: center;
+    width: 150px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-left: 130px;
+    margin-top: -15px;
+}
+
+.button:hover {
+    background: #3a5a80;
+}
+
+.papka {
+    width: 90px;
+    height: 30px;
+    border: 2px solid rgb(68, 68, 68);
+    text-align: center;
+    background: rgba(146, 139, 137, 0.877);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20%;
+    position: relative;
+    top: -645px;
+    margin-left: 390px;
+    display: flex;
+}
+
+.papka a {
+    color: white;
+    text-decoration: none;
+}
+
+.papka a:hover {
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+}
+
+.kash {
+    width: 52px;
+    height: 25px;
+    border: 2px solid rgb(68, 68, 68);
+    text-align: center;
+    background: rgba(146, 139, 137, 0.877);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20%;
+    position: relative;
+    top: -660px;
+    margin-left: 390px;
+    display: flex;
+}
+
+.kash a {
+    color: white;
+    text-decoration: none;
+}
+
+.kash a:hover {
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+}
+
+.language {
+    width: 60px;
+    height: 25px;
+    border: 2px solid rgb(68, 68, 68);
+    text-align: center;
+    background: rgba(146, 139, 137, 0.877);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20%;
+    position: relative;
+    top: -675px;
+    margin-left: 390px;
+    display: flex;
+}
+
+.language a {
+    color: white;
+    text-decoration: none;
+}
+
+.language a:hover {
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+}
+
+.underline {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, #4a6fa5, transparent);
+    margin-bottom: 15px;
+}
+
+.events-section {
+    width: 500px;
+    margin-left: 700px;
+    background: rgba(133, 190, 122, 0.247);
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-top: -1020px;
+}
+
+.events-title {
+    background: #969090;
+    color: rgb(255, 255, 255);
+    padding: 16px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.events-slider {
+    height: 400px;
+    position: relative;
+    display:flex;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #3a598065;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.placeholder {
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Показываем активный слайд */
+#slide1:checked ~ .slide:nth-of-type(1),
+#slide2:checked ~ .slide:nth-of-type(2) {
+    opacity: 1;
+}
+
+.slider-controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    background: rgb(129, 129, 119);
+}
+
+.control-arrow {
+    background: #444;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin: 0 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.dots {
+    display: flex;
+    gap: 15px;
+    margin: 0 20px;
+}
+
+.dot {
+    color: #ccc;
+    font-size: 24px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Активная точка */
+#slide1:checked ~ .slider-controls .dots label:nth-child(1),
+#slide2:checked ~ .slider-controls .dots label:nth-child(2) {
+    color: #333;
+}
+
+/* Иконки поддержки и уведомлений */
+.foto {
+    position: absolute;
+    top: 20px;
+    right: 50px;
+    display: flex;
+    flex-direction: row; /* ← Горизонтально */
+    gap: 20px; /* ← Расстояние между ними 20px */
+    z-index: 100;
+    align-items: center; /* ← Выравнивание по центру */
+    margin-right: 265px;
+}
+
+.pod {
+    width: 110px;
+    height: 110px;
+    border-radius: 5%;
+    border: 3px groove #9060ac;
+    object-fit: cover;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: block;
+}
+
+.pod:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 20px 8px rgba(144, 96, 172, 0.6);
+    transform: scale(1.05);
+}
+
+/* Уведомления с всплывающим окном на чистом CSS */
+.uved-container {
+    position: relative;
+}
+
+.notification-toggle {
+    display: none;
+}
+
+.uved {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 1px solid #000000;
+    object-fit: cover;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: block;
+}
+
+.uved:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 15px 5px rgba(158, 132, 173, 0.7);
+    transform: scale(1.05);
+}
+
+/* Всплывающее окно уведомлений */
+.notification-popup {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 1000;
+    margin-top: 10px;
+}
+
+.notification-toggle:checked ~ .notification-popup {
+    display: block;
+}
+
+.notification-content {
+    padding: 20px;
+}
+
+.notification-content h3 {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 2px solid #4a6fa5;
+    padding-bottom: 10px;
+}
+
+.notification-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.notification-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.notification-close {
+    display: block;
+    background: #4a6fa5;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.notification-close:hover {
+    background: #3a5a80;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-header {
+    width: 350px;
+    display: block;
+    padding: 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    top:40px;
+    margin-left: 1290px;
+    margin-top: -340px;
+}
+
+.menu-header::after {
+    content: "▼";
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    transition: transform 0.3s;
+}
+
+.menu-toggle:checked ~ .menu-header::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.menu-items {
+    display: none;
+    list-style: none;
+    width: 380px;
+    margin-left: 1290px;
+    margin-top: 40px;
+}
+
+.menu-toggle:checked ~ .menu-items {
+    display: block;
+}
+
+.menu-items li {
+    border-bottom: 1px solid #eee;
+    position: relative;
+}
+
+.menu-items li:last-child {
+    border-bottom: none;
+}
+
+.menu-link {
+    display: block;
+    padding: 12px 15px;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.menu-link:hover {
+    background: #f9f9f9;
+}
+
+.popup-toggle {
+    display: none;
+}
+
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+
+.popup-toggle:checked ~ .popup-overlay {
+    display: block;
+}
+
+.popup-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+
+.popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    min-width: 300px;
+    max-width: 400px;
+    z-index: 1001;
+}
+
+.popup-close {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 25px;
+    height: 25px;
+    background: #333;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.popup h3 {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+}
+
+.popup p {
+    margin: 0;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Подвал */
+.footer {
+    background: rgb(114, 170, 161);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.naz 
+{
+    margin-left: 30px;
+    margin-top: 170px;
+}
+
+.naz a
+{
+    text-decoration: none;
+}
+
+/* Для планшетов */
+@media (max-width: 768px) {
+    .body {
+        padding: 10px;
+    }
+    
+    h1 {
+        text-align: center;
+        margin-left: 0;
+        font-size: 22px;
+    }
+    
+    .photo {
+        width: 250px;
+        height: 250px;
+        margin: 10px auto;
+        display: block;
+    }
+    
+    .block {
+        width: 100%;
+        margin: 15px 0;
+        padding: 15px;
+    }
+    
+    .button {
+        margin: 15px auto;
+        display: block;
+        width: 140px;
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+    
+    .oboi, .papka, .kash, .language {
+        position: static;
+        margin: 8px;
+        display: inline-block;
+        top: 0;
+        padding: 15px;
+    }
+    
+    .oboi {
+        width: 80px;
+        height: 30px;
+    }
+    
+    .papka {
+        width: 80px;
+        height: 25px;
+    }
+    
+    .kash {
+        width: 45px;
+        height: 20px;
+    }
+    
+    .language {
+        width: 55px;
+        height: 20px;
+    }
+    
+    .oboi a, .papka a, .kash a, .language a {
+        font-size: 11px;
+    }
+    
+    .events-section {
+        width: 100%;
+        margin: 20px 0;
+        position: static;
+    }
+    
+    .events-title {
+        font-size: 18px;
+        padding: 14px;
+    }
+    
+    .events-slider {
+        height: 300px;
+    }
+    
+    .foto {
+        position: static;
+        justify-content: center;
+        margin: 15px 0;
+        flex-direction: row;
+    }
+    
+    .pod, .uved {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .menu-header {
+        position: static;
+        width: 100%;
+        margin: 15px 0;
+    }
+    
+    .menu-items {
+        position: static;
+        width: 100%;
+        margin: 0;
+    }
+    
+    .naz {
+        margin: 15px 0;
+        text-align: center;
+    }
+    
+    .footer {
+        position: relative;
+        margin-top: 20px;
+        padding: 15px;
+    }
+    
+    .footer p {
+        font-size: 13px;
+    }
+}
+
+/* Для телефонов */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+    
+    .photo {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .block h2 {
+        font-size: 16px;
+    }
+    
+    .block p {
+        font-size: 13px;
+    }
+    
+    .button {
+        width: 130px;
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+    
+    .oboi, .papka, .kash, .language {
+        padding: 12px;
+        margin: 5px;
+    }
+    
+    .oboi a, .papka a, .kash a, .language a {
+        font-size: 10px;
+    }
+    
+    .events-title {
+        font-size: 16px;
+        padding: 12px;
+    }
+    
+    .events-slider {
+        height: 250px;
+    }
+    
+    .control-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+    
+    .pod, .uved {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .menu-header {
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    .menu-link {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .footer p {
+        font-size: 12px;
+    }
+}
+

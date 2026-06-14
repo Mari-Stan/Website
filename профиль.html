@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="профиль.css">
+    <body class = "body">
+        <header>
+            <h1>Мой профиль</h1> 
+        </header>
+          <img src="ава.jpg" alt="Навигация" usemap="#navigation" class="photo" target = "Profile">
+          <div class="block">
+           <h2>О себе</h2>
+        <div class="underline"></div>
+        <p>Привет! Меня зовут Мура, мне 14. Я живу в Морском районе. Люблю петь, танцевать, учусь играть на гитаре, а также рисую.</p>
+        <p>Мой любимый праздник - новый год.</p>
+        <p>Если нужна будет помощь - зовите, я всегда буду рада помочь, чем смогу!</p>
+    </div>
+        
+        <div class="button">ИЗМЕНИТЬ</div>
+        
+<div class="oboi">
+    <nav>
+        <h3><a href="#">сменить обои</a></h3> 
+    </nav>
+</div>
+
+<div class="papka">
+    <nav>
+        <h3><a href="#">папка с чатами</a></h3> 
+    </nav>
+</div>
+
+<div class="kash">
+    <nav>
+        <h3><a href="#">КЭШ</a></h3> 
+    </nav>
+</div>
+
+<div class="language">
+    <nav>
+        <h3><a href="#">язык</a></h3> 
+    </nav>
+</div>
+
+<div class="events-section">
+    <div class="events-title">ПОСЛЕДНИЕ СОБЫТИЯ</div>
+    
+    <div class="events-slider">
+        <!-- Первый слайд -->
+        <input type="radio" name="slide" id="slide1" checked>
+        <div class="slide">
+            <div style="font-size: 40px;">📷</div>
+        </div>
+        
+        <!-- Второй слайд -->
+        <input type="radio" name="slide" id="slide2">
+        <div class="slide">
+            <div class="placeholder">
+                <div style="font-size: 40px;">📷</div>
+                <div style="margin-top: 10px;">Второе событие</div>
+            </div>
+        </div>
+        
+        <!-- Управление -->
+        <div class="slider-controls">
+            <label for="slide1" class="control-arrow"><</label>
+            
+            <div class="dots">
+                <label for="slide1" class="dot active">•</label>
+                <label for="slide2" class="dot">•</label>
+            </div>
+            
+            <label for="slide2" class="control-arrow">></label>
+        </div>
+    </div>
+</div>
+
+<div class="foto">
+    <a href="поддержка.html">
+        <img src="поддержка.jpg" alt="Чат поддержка" class="pod">
+    </a>
+    
+    <div class="uved-container">
+        <input type="checkbox" id="notification-toggle" class="notification-toggle">
+        <label for="notification-toggle">
+            <img src="уведомления.png" alt="Уведомления" class="uved">
+        </label>
+        
+        <div class="notification-popup">
+            <div class="notification-content">
+                <h3>Уведомления</h3>
+                <ul class="notification-list">
+                    <li>Новое сообщение</li>
+                    <li>Обновление профиля</li>
+                    <li>Новое уведомление</li>
+                    <li>Напоминание о событии</li>
+                </ul>
+                <label for="notification-toggle" class="notification-close">
+                    Закрыть
+                </label>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="user-menu">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-header">
+        <span>Меню пользователя</span>
+    </label>
+    
+    <ul class="menu-items">
+        <li>
+            <input type="checkbox" id="popup1" class="popup-toggle">
+            <label for="popup1" class="menu-link">ПАРОЛЬ</label>
+            <div class="popup-overlay">
+                <label for="popup1" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup1" class="popup-close">×</label>
+                    <h3>ПАРОЛЬ</h3>
+                    <p>Информация о пароле</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup2" class="popup-toggle">
+            <label for="popup2" class="menu-link">ПОЧТА</label>
+            <div class="popup-overlay">
+                <label for="popup2" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup2" class="popup-close">×</label>
+                    <h3>ПОЧТА</h3>
+                    <p>Информация о почте</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup3" class="popup-toggle">
+            <label for="popup3" class="menu-link">НАСПОРТНЫЕ ДАННЫЕ</label>
+            <div class="popup-overlay">
+                <label for="popup3" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup3" class="popup-close">×</label>
+                    <h3>НАСПОРТНЫЕ ДАННЫЕ</h3>
+                    <p>Паспортные данные</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup4" class="popup-toggle">
+            <label for="popup4" class="menu-link">ЗАЯВКИ</label>
+            <div class="popup-overlay">
+                <label for="popup4" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup4" class="popup-close">×</label>
+                    <h3>ЗАЯВКИ</h3>
+                    <p>Ваши заявки</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup5" class="popup-toggle">
+            <label for="popup5" class="menu-link">МЕД. ПОЛЮС</label>
+            <div class="popup-overlay">
+                <label for="popup5" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup5" class="popup-close">×</label>
+                    <h3>МЕД. ПОЛЮС</h3>
+                    <p>Медицинский полис</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup6" class="popup-toggle">
+            <label for="popup6" class="menu-link">СНИЛС</label>
+            <div class="popup-overlay">
+                <label for="popup6" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup6" class="popup-close">×</label>
+                    <h3>СНИЛС</h3>
+                    <p>Номер СНИЛС</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup7" class="popup-toggle">
+            <label for="popup7" class="menu-link">МЕСТО ПРОЖИВАНИЯ</label>
+            <div class="popup-overlay">
+                <label for="popup7" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup7" class="popup-close">×</label>
+                    <h3>МЕСТО ПРОЖИВАНИЯ</h3>
+                    <p>Адрес проживания</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup8" class="popup-toggle">
+            <label for="popup8" class="menu-link">ПОСЛЕДНИЕ ПОСЕЩЕНИЯ</label>
+            <div class="popup-overlay">
+                <label for="popup8" class="popup-bg"></label>
+                <div class="popup">
+<label for="popup8" class="popup-close">×</label>
+                    <h3>ПОСЛЕДНИЕ ПОСЕЩЕНИЯ</h3>
+                    <p>История посещений</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup9" class="popup-toggle">
+            <label for="popup9" class="menu-link">10306 ШАГОВ ЗА СЕГОДНЯ</label>
+            <div class="popup-overlay">
+                <label for="popup9" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup9" class="popup-close">×</label>
+                    <h3>10306 ШАГОВ ЗА СЕГОДНЯ</h3>
+                    <p>Статистика активности</p>
+                </div>
+            </div>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="popup10" class="popup-toggle">
+            <label for="popup10" class="menu-link">МОИ ДОСТИЖЕНИЯ</label>
+            <div class="popup-overlay">
+                <label for="popup10" class="popup-bg"></label>
+                <div class="popup">
+                    <label for="popup10" class="popup-close">×</label>
+                    <h3>МОИ ДОСТИЖЕНИЯ</h3>
+                    <p>Ваши достижения</p>
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+
+<div class = "naz">
+<h2><a href="СайтUntitled-11.html">НАЗАД</a></h2>
+</div>
+
+<footer class="footer">
+    <p>ПОДВАЛ <br>
+        Телешева Мария Сергеевна, <br>
+        Студентка второго курса, группы 24290907/2091
+    </p>
+</footer>
+
+    </body>
+</head>
+</html> 

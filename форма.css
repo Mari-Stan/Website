@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("обои\ профиля.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.form {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 450px;
+    width: 100%;
+    border: 3px groove #9060ac;
+    margin: 20px auto;
+}
+
+.form h2 {
+    color: #666699;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    transition: all 0.3s;
+}
+
+.icon:focus-within {
+    border-color: #9060ac;
+    box-shadow: 0 0 10px rgba(144, 96, 172, 0.3);
+}
+
+.icon span {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #666699;
+}
+
+.icon input {
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+    background: transparent;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.half {
+    flex: 1;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.checkbox input {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+}
+
+.reg {
+    width: 100%;
+    background: linear-gradient(to right, #666699, #9060ac);
+    color: white;
+    border: none;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.reg a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.reg:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(144, 96, 172, 0.4);
+}
+
+.reg:active {
+    transform: translateY(0);
+}
+
+/* Подвал */
+.footer {
+    background: rgb(114, 170, 161);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* АДАПТАЦИЯ */
+
+/* Для небольших ноутбуков */
+@media (max-width: 1024px) {
+    .form {
+        max-width: 400px;
+        padding: 25px;
+    }
+    
+    .form h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    
+    h3 {
+        font-size: 18px;
+    }
+}
+
+/* Для планшетов*/
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    .form {
+        max-width: 350px;
+        padding: 20px;
+        border-radius: 15px;
+    }
+    
+    .form h2 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    
+    h3 {
+        font-size: 16px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+    }
+    
+    .icon {
+        padding: 4px 12px;
+        margin-bottom: 12px;
+    }
+    
+    .icon span {
+        font-size: 18px;
+    }
+    
+    .icon input {
+        padding: 10px 0;
+        font-size: 15px;
+    }
+    
+    .row {
+        gap: 12px;
+    }
+    
+    .checkbox {
+        font-size: 13px;
+        margin: 12px 0;
+    }
+    
+    .checkbox input {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .reg {
+        padding: 14px;
+        font-size: 16px;
+    }
+    
+    .footer {
+        padding: 15px;
+    }
+    
+    .footer p {
+        font-size: 13px;
+    }
+}
+
+/* Для телефонов */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .form {
+        max-width: 100%;
+        padding: 15px;
+        border-radius: 12px;
+        margin: 10px auto;
+    }
+    
+    .form h2 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    
+    h3 {
+        font-size: 14px;
+        margin-top: 5px;
+margin-bottom: 5px;
+    }
+    
+    .icon {
+        padding: 3px 10px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+    }
+    
+    .icon span {
+        font-size: 16px;
+        margin-right: 8px;
+    }
+    
+    .icon input {
+        padding: 8px 0;
+        font-size: 14px;
+    }
+    
+    .row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .half {
+        width: 100%;
+    }
+    
+    .checkbox {
+        font-size: 12px;
+        margin: 10px 0;
+    }
+    
+    .checkbox input {
+        width: 14px;
+        height: 14px;
+        margin-right: 8px;
+    }
+    
+    .reg {
+        padding: 12px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+    
+    .footer {
+        padding: 12px;
+    }
+    
+    .footer p {
+        font-size: 12px;
+    }
+}
